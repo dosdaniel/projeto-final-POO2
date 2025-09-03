@@ -22,7 +22,7 @@ import lombok.ToString;
 @ToString(exclude = "cursos")
 @EqualsAndHashCode(exclude = "cursos")
 @NoArgsConstructor
-@AllArgsConstructor // Gera construtor com todos os campos (ignora cursos pois já está sendo inicializado)
+@AllArgsConstructor
 @Entity
 public class Aluno implements Serializable{
 
